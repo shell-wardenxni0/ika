@@ -15,7 +15,7 @@ anemo.workspace = true
 anyhow = { workspace = true, features = ["backtrace"] }
 dirs.workspace = true
 once_cell.workspace = true
-rand = "0.8" # use old version for compatability with fastcrypto
+rand = "0.9" # use old version for compatability with fastcrypto
 serde = { workspace = true, features = ["derive", "rc"] }
 serde_with.workspace = true
 prometheus.workspace = true

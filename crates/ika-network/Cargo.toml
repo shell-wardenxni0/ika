@@ -28,7 +28,7 @@ tokio = { workspace = true, features = ["full"] }
 tracing.workspace = true
 futures.workspace = true
 tap.workspace = true
-rand = "0.8" # use old version for compatability with fastcrypto
+rand = "0.9" # use old version for compatability with fastcrypto
 anyhow.workspace = true
 prometheus.workspace = true
 mysten-metrics.workspace = true
