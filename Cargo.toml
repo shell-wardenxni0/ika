@@ -109,7 +109,7 @@ bcs = "0.1.4"
 byteorder = "1.4.3"
 bytes = { version = "1.5.0", features = ["serde"] }
 chrono = { version = "0.4.39", features = ["clock", "serde"] }
-clap = { version = "4.4", features = ["derive", "wrap_help"] }
+clap = { version = "4.5", features = ["derive", "wrap_help"] }
 colored = "3.0.0"
 count-min-sketch = "0.1.7"
 criterion = { version = "0.6.0", features = [
